@@ -1,0 +1,32 @@
+[project]
+name = "entregasatc"
+version = "0.1.0"
+description = "Pipeline analítico de delivery de alimentos — Trabalho Final Engenharia de Dados"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "faker>=24.0",
+    "psycopg2-binary>=2.9",
+    "sqlalchemy>=2.0",
+    "pandas>=2.0",
+    "minio>=7.2",
+    "pyspark==3.5.1",
+    "delta-spark==3.2.0",
+    "setuptools>=69.0",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "ruff>=0.4",
+    "mkdocs>=1.6",
+    "mkdocs-material>=9.5",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

@@ -1,0 +1,19 @@
+site_name: EntregaSATC — Documentação
+site_description: Pipeline de dados delivery — Trabalho Final Engenharia de Dados
+repo_url: https://github.com/SEU_USUARIO/pipeline-delivery-entregasatc
+theme:
+  name: material
+  language: pt
+  palette:
+    - scheme: default
+      primary: deep orange
+      accent: amber
+nav:
+  - Início: index.md
+  - Arquitetura: arquitetura.md
+  - Pipeline Medalhão: pipeline.md
+  - Modelo de Dados: modelo-dados.md
+  - Apache Spark: spark.md
+  - Orquestração Airflow: airflow.md
+  - Dashboard Metabase: dashboard.md
+  - Como Reproduzir: reproducao.md

@@ -1,0 +1,33 @@
+# Ambiente Python
+.venv/
+__pycache__/
+*.py[cod]
+.python-version.local
+
+# Credenciais locais (nunca commitar)
+Docs/gerenciamento-projeto/credenciais-local.md
+
+# Dados gerados localmente (camadas medalhão)
+data/
+
+# Spark / Delta
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Logs e temporários
+logs/
+.tmp/
+*.log
+
+# MkDocs build
+site/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# SO
+.DS_Store
+Thumbs.db
